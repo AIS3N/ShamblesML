@@ -1,7 +1,8 @@
-TER-RCNN
+FASTER-RCNN
 
   - Installation Protobuf
   - Extraire models
+  - Edit Config WORK_PATH
   - Dans models/research :
       ```
       protoc object_detection/protos/*.proto --python_out=.
