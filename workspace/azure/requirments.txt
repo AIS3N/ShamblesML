@@ -1,0 +1,3 @@
+azureml-core
+azureml-dataset-runtime
+https://docs.microsoft.com/en-us/dotnet/core/install/
